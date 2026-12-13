@@ -6,3 +6,5 @@ Scheduled GitHub Action (every 5 min) that reads new lines from a SCUM server's 
 - State: tiny `state.json` ({file, offset}) on the `state` branch, committed only when it changes. No chat content is stored.
 - Secrets (Settings > Secrets and variables > Actions): `SFTP_HOST`, `SFTP_PORT`, `SFTP_USER`, `SFTP_PATH`, `SFTP_PASSWORD`, `DISCORD_WEBHOOK_URL`.
 - First run with no state seeds at the end of the newest log (no backlog).
+
+- Live repo: https://github.com/hermangeel/scum-chat-relay (moved 13 Dec 2026 from HermanGeel25/scum-chat-relay, whose workflow is disabled).
